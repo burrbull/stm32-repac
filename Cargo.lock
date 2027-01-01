@@ -164,14 +164,37 @@ name = "stm32-repac"
 version = "0.1.0"
 dependencies = [
  "defmt",
+ "stm32c0",
  "stm32f0",
  "stm32f1",
  "stm32f2",
  "stm32f3",
  "stm32f4",
  "stm32f7",
+ "stm32g0",
  "stm32g4",
+ "stm32h5",
  "stm32h7",
+ "stm32l0",
+ "stm32l1",
+ "stm32l4",
+ "stm32l5",
+ "stm32mp1",
+ "stm32n6",
+ "stm32u0",
+ "stm32u5",
+ "stm32wb",
+ "stm32wl",
+]
+
+[[package]]
+name = "stm32c0"
+version = "0.16.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "c6999cb5bf6b9cf0efd1184cd14d3d2a1fdc03de4603fba7d840492be0e3de1f"
+dependencies = [
+ "cortex-m",
+ "vcell",
 ]
 
 [[package]]
@@ -235,6 +258,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "stm32g0"
+version = "0.16.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "5ed022316ade89cfe624e36a3bed2d47f1b77bde32fdab699d44cc57763c2357"
+dependencies = [
+ "cortex-m",
+ "vcell",
+]
+
+[[package]]
 name = "stm32g4"
 version = "0.16.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -245,10 +278,120 @@ dependencies = [
 ]
 
 [[package]]
+name = "stm32h5"
+version = "0.16.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "83d941dd23934d2010882e89ad6c61b54e2bef3d46a5da04a3e8694e03a8387e"
+dependencies = [
+ "cortex-m",
+ "vcell",
+]
+
+[[package]]
 name = "stm32h7"
 version = "0.16.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "55e8634413ba08452b793b2f0f8574edd801a65b24c7f3cdce8034eef1359db4"
+dependencies = [
+ "cortex-m",
+ "vcell",
+]
+
+[[package]]
+name = "stm32l0"
+version = "0.16.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "3ec394b81612f0ce2e898558802424c74d33a510b1c49ce8ed22828ed7cbcbef"
+dependencies = [
+ "cortex-m",
+ "vcell",
+]
+
+[[package]]
+name = "stm32l1"
+version = "0.16.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "7594a158e864f4daa9159870a6032508b76bcc5b858976bd9c75fd4892af2b2d"
+dependencies = [
+ "cortex-m",
+ "vcell",
+]
+
+[[package]]
+name = "stm32l4"
+version = "0.16.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "8dfaa439f24a5cf2f34c0e609204537d61e36b6df29200c4a95b66f5751bd54b"
+dependencies = [
+ "cortex-m",
+ "vcell",
+]
+
+[[package]]
+name = "stm32l5"
+version = "0.16.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "b610dd860b1e31ab65704264aeaae009b5ecd249142b9fe176983d30c5bccfae"
+dependencies = [
+ "cortex-m",
+ "vcell",
+]
+
+[[package]]
+name = "stm32mp1"
+version = "0.16.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "22935100ca23349a1c5daa72981fb28c56854cd362f31f5299246c612a35fcc5"
+dependencies = [
+ "cortex-m",
+ "vcell",
+]
+
+[[package]]
+name = "stm32n6"
+version = "0.16.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "b97c9af0011067ef9d68f977472331658f9d67f99619babaabdaab57f13fffd7"
+dependencies = [
+ "cortex-m",
+ "vcell",
+]
+
+[[package]]
+name = "stm32u0"
+version = "0.16.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "64bcb5114b13ae5a7422ee319d0f987e95ed6b636ddad093ada604ff65d1b972"
+dependencies = [
+ "cortex-m",
+ "vcell",
+]
+
+[[package]]
+name = "stm32u5"
+version = "0.16.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "9d618b263f62f04405cb1a67976740dd89dfe82eb70f42811dc63ce24b09198f"
+dependencies = [
+ "cortex-m",
+ "vcell",
+]
+
+[[package]]
+name = "stm32wb"
+version = "0.16.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "63b3d083630b8ec736c4972dd14e3da2083db3becdd1d6efde95ecca82d51f59"
+dependencies = [
+ "cortex-m",
+ "vcell",
+]
+
+[[package]]
+name = "stm32wl"
+version = "0.16.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "b02293431c834e65208ff94ebe4b8b7ddb955f0318f63f8458d598d875a8b236"
 dependencies = [
  "cortex-m",
  "vcell",
@@ -278,18 +421,18 @@ dependencies = [
 
 [[package]]
 name = "thiserror"
-version = "2.0.30"
+version = "2.0.31"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e72bd5725cd8a3a56d81a92de131c7ee547b4197a9936e3002faa58f2ab4fbf9"
+checksum = "57fbff919f794f6ba95147b59dae8081ef492bc1074df2c8b37ce353e448a76c"
 dependencies = [
  "thiserror-impl",
 ]
 
 [[package]]
 name = "thiserror-impl"
-version = "2.0.30"
+version = "2.0.31"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8ae202eebd806adbad2b4f062a93543f8994f95f6fb710b3a6a57b4b1a3f6b38"
+checksum = "297f3dfdf5dc109245ee931890ac18b1c6f7402c64f9d30f011c9130f85afe1e"
 dependencies = [
  "proc-macro2",
  "quote",

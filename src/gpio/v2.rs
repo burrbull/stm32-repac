@@ -259,7 +259,6 @@ cfg_if! {any(
 cfg_if! {any(
     feature = "f0",
     feature = "f413",
-    feature = "f423",
 ) => {
     use crate::pac::gpiof;
     impl_ext!(gpiof);
@@ -283,10 +282,7 @@ cfg_if! {any(
     feature = "f2",
     feature = "f405",
     feature = "f407",
-    feature = "f415",
-    feature = "f417",
     feature = "f427",
-    feature = "f437",
 ) => {
     use crate::pac::gpioi;
     impl_ext!(gpioi);

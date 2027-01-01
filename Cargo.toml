@@ -10,7 +10,13 @@ edition = "2024"
 rust-version = "1.95"
 
 [features]
-defmt = ["dep:defmt"]
+defmt = [
+    "dep:defmt",
+]
+
+c011 = ["c0", "stm32c0?/stm32c011"]
+c031 = ["c0", "stm32c0?/stm32c031"]
+c071 = ["c0", "stm32c0?/stm32c071"]
 
 f0x0 = ["f0", "stm32f0?/stm32f0x0"]
 f0x1 = ["f0", "stm32f0?/stm32f0x1"]
@@ -20,7 +26,6 @@ f0x8 = ["f0", "stm32f0?/stm32f0x8"]
 f100 = ["f1", "stm32f1?/stm32f100"]
 f101 = ["f1", "stm32f1?/stm32f101"]
 f103 = ["f1", "stm32f1?/stm32f103", "uart4"]
-f105 = ["f1", "stm32f1?/stm32f107", "uart4"]
 f107 = ["f1", "stm32f1?/stm32f107", "uart4"]
 
 f215 = ["f2", "stm32f2?/stm32f215"]
@@ -35,20 +40,14 @@ f373 = ["f3", "stm32f3?/stm32f373"]
 f401 = ["f4", "stm32f4?/stm32f401"]
 f405 = ["f4", "stm32f4?/stm32f405", "uart4"]
 f407 = ["f4", "stm32f4?/stm32f407", "uart4"]
-f415 = ["f4", "stm32f4?/stm32f405", "uart4"]
-f417 = ["f4", "stm32f4?/stm32f407", "uart4"]
 f410 = ["f4", "stm32f4?/stm32f410"]
 f411 = ["f4", "stm32f4?/stm32f411"]
 f412 = ["f4", "stm32f4?/stm32f412"]
 f413 = ["f4", "stm32f4?/stm32f413", "uart4"]
-f423 = ["f4", "stm32f4?/stm32f413", "uart4"]
 f427 = ["f4", "stm32f4?/stm32f427", "uart4"]
 f429 = ["f4", "stm32f4?/stm32f429", "uart4"]
-f437 = ["f4", "stm32f4?/stm32f427", "uart4"]
-f439 = ["f4", "stm32f4?/stm32f429", "uart4"]
 f446 = ["f4", "stm32f4?/stm32f446", "uart4"]
 f469 = ["f4", "stm32f4?/stm32f469", "uart4"]
-f479 = ["f4", "stm32f4?/stm32f469", "uart4"]
 
 f722 = ["f7", "stm32f7?/stm32f722"]
 f723 = ["f7", "stm32f7?/stm32f723"]
@@ -66,6 +65,19 @@ f777 = ["f7", "stm32f7?/stm32f777"]
 f778 = ["f7", "stm32f7?/stm32f778"]
 f779 = ["f7", "stm32f7?/stm32f779"]
 
+g030 = ["g0", "stm32g0?/stm32g030"]
+g031 = ["g0", "stm32g0?/stm32g031"]
+g041 = ["g0", "stm32g0?/stm32g041"]
+g050 = ["g0", "stm32g0?/stm32g050"]
+g051 = ["g0", "stm32g0?/stm32g051"]
+g061 = ["g0", "stm32g0?/stm32g061"]
+g070 = ["g0", "stm32g0?/stm32g070"]
+g071 = ["g0", "stm32g0?/stm32g071"]
+g081 = ["g0", "stm32g0?/stm32g081"]
+g0b0 = ["g0", "stm32g0?/stm32g0b0"]
+g0b1 = ["g0", "stm32g0?/stm32g0b1"]
+g0c1 = ["g0", "stm32g0?/stm32g0c1"]
+
 g431 = ["g4", "stm32g4?/stm32g431"]
 g441 = ["g4", "stm32g4?/stm32g441"]
 g471 = ["g4", "stm32g4?/stm32g471"]
@@ -75,6 +87,13 @@ g483 = ["g4", "stm32g4?/stm32g483"]
 g484 = ["g4", "stm32g4?/stm32g484", "hrtim_v2"]
 g491 = ["g4", "stm32g4?/stm32g491"]
 g4a1 = ["g4", "stm32g4?/stm32g4a1"]
+
+h503 = ["h5", "stm32h5?/stm32h503"]
+h523 = ["h5", "stm32h5?/stm32h523"]
+h533 = ["h5", "stm32h5?/stm32h533"]
+h562 = ["h5", "stm32h5?/stm32h562"]
+h563 = ["h5", "stm32h5?/stm32h563"]
+h573 = ["h5", "stm32h5?/stm32h573"]
 
 h723 = ["h7", "stm32h7?/stm32h723"]
 h725 = ["h7", "stm32h7?/stm32h725"]
@@ -98,21 +117,87 @@ h757cm7 = ["h7", "stm32h7?/stm32h757cm7", "hrtim_v1_1"]
 h7a3 = ["h7", "stm32h7?/stm32h7a3"]
 h7b0 = ["h7", "stm32h7?/stm32h7b0"]
 h7b3 = ["h7", "stm32h7?/stm32h7b3"]
-h7r = ["h7", "stm32h7?/stm32h7r"]
-h7s = ["h7", "stm32h7?/stm32h7s"]
+h7r = ["h7plus", "stm32h7?/stm32h7r"]
+h7s = ["h7plus", "stm32h7?/stm32h7s"]
+
+l0x0 = ["l0", "stm32l0?/stm32l0x0"]
+l0x1 = ["l0", "stm32l0?/stm32l0x1"]
+l0x2 = ["l0", "stm32l0?/stm32l0x2"]
+l0x3 = ["l0", "stm32l0?/stm32l0x3"]
+
+l100 = ["l1", "stm32l1?/stm32l100"]
+l151 = ["l1", "stm32l1?/stm32l151"]
+l152 = ["l1", "stm32l1?/stm32l152"]
+l162 = ["l1", "stm32l1?/stm32l162"]
+
+l412 = ["l4", "stm32l4?/stm32l412"]
+l4x1 = ["l4", "stm32l4?/stm32l4x1"]
+l4x2 = ["l4", "stm32l4?/stm32l4x2"]
+l4x3 = ["l4", "stm32l4?/stm32l4x3"]
+l4x5 = ["l4", "stm32l4?/stm32l4x5"]
+l4x6 = ["l4", "stm32l4?/stm32l4x6"]
+l4p5 = ["l4plus", "stm32l4?/stm32l4p5"]
+l4r5 = ["l4plus", "stm32l4?/stm32l4r5"]
+l4r9 = ["l4plus", "stm32l4?/stm32l4r9"]
+
+l552 = ["l5", "stm32l5?/stm32l552"]
+l562 = ["l5", "stm32l5?/stm32l562"]
+
+mp153 = ["mp1", "stm32mp1?/stm32mp153"]
+mp157 = ["mp1", "stm32mp1?/stm32mp157"]
+
+n645 = ["n6", "stm32n6?/stm32n645"]
+n647 = ["n6", "stm32n6?/stm32n647"]
+n655 = ["n6", "stm32n6?/stm32n655"]
+n657 = ["n6", "stm32n6?/stm32n657"]
+
+u031 = ["u0", "stm32u0?/stm32u031"]
+u073 = ["u0", "stm32u0?/stm32u073"]
+u083 = ["u0", "stm32u0?/stm32u083"]
+
+u535 = ["u5", "stm32u5?/stm32u535"]
+u545 = ["u5", "stm32u5?/stm32u545"]
+u575 = ["u5", "stm32u5?/stm32u575"]
+u585 = ["u5", "stm32u5?/stm32u585"]
+u595 = ["u5", "stm32u5?/stm32u595"]
+u599 = ["u5", "stm32u5?/stm32u599"]
+u5a5 = ["u5", "stm32u5?/stm32u5a5"]
+u5a9 = ["u5", "stm32u5?/stm32u5a9"]
+
+wl5x_cm0p = ["wl", "stm32wl?/stm32wl5x_cm0p"]
+wl5x_cm4 = ["wl", "stm32wl?/stm32wl5x_cm4"]
+wle5 = ["wl", "stm32wl?/stm32wle5"]
+
+wb55 = ["wb", "stm32wb?/stm32wb55"]
 
 # Internal features
+c0 = ["dep:stm32c0"]
 f0 = ["dep:stm32f0", "uart_v1", "gpio_v1"]
 f1 = ["dep:stm32f1", "uart_v1", "gpio_v1"]
 f2 = ["dep:stm32f2", "uart_v2", "gpio_v2"]
 f3 = ["dep:stm32f3", "uart_v3", "gpio_v2"]
 f4 = ["dep:stm32f4", "uart_v2", "gpio_v2"]
 f7 = ["dep:stm32f7", "uart_v3", "gpio_v2"]
+g0 = ["dep:stm32g0"]
 g4 = ["dep:stm32g4", "uart_v4", "gpio_v2"]
+h5 = ["dep:stm32h5"]
 h7 = ["dep:stm32h7", "uart_v4", "gpio_v2"]
+h7plus = ["dep:stm32h7", "uart_v4", "gpio_v3"]
+l0 = ["dep:stm32l0"]
+l1 = ["dep:stm32l1"]
+l4 = ["dep:stm32l4"]
+l4plus = ["dep:stm32l4"]
+l5 = ["dep:stm32l5"]
+mp1 = ["dep:stm32mp1"]
+n6 = ["dep:stm32n6"]
+u0 = ["dep:stm32u0"]
+u5 = ["dep:stm32u5"]
+wl = ["dep:stm32wl"]
+wb = ["dep:stm32wb"]
 
 gpio_v1 = []
 gpio_v2 = []
+gpio_v3 = []
 hrtim_v1 = []
 hrtim_v1_1 = []
 hrtim_v2 = []
@@ -123,12 +208,25 @@ uart_v4 = []
 uart4 = []
 
 [dependencies]
+stm32c0 = { version = "0.16.0", optional = true, default-features = false }
 stm32f0 = { version = "0.16.0", optional = true, default-features = false }
 stm32f1 = { version = "0.16.0", optional = true, default-features = false }
 stm32f2 = { version = "0.16.0", optional = true, default-features = false }
 stm32f3 = { version = "0.16.0", optional = true, default-features = false }
 stm32f4 = { version = "0.16.0", optional = true, default-features = false }
 stm32f7 = { version = "0.16.0", optional = true, default-features = false }
+stm32g0 = { version = "0.16.0", optional = true, default-features = false }
 stm32g4 = { version = "0.16.0", optional = true, default-features = false }
+stm32h5 = { version = "0.16.0", optional = true, default-features = false }
 stm32h7 = { version = "0.16.0", optional = true, default-features = false }
+stm32l0 = { version = "0.16.0", optional = true, default-features = false }
+stm32l1 = { version = "0.16.0", optional = true, default-features = false }
+stm32l4 = { version = "0.16.0", optional = true, default-features = false }
+stm32l5 = { version = "0.16.0", optional = true, default-features = false }
+stm32mp1 = { version = "0.16.0", optional = true, default-features = false }
+stm32n6 = { version = "0.16.0", optional = true, default-features = false }
+stm32u0 = { version = "0.16.0", optional = true, default-features = false }
+stm32u5 = { version = "0.16.0", optional = true, default-features = false }
+stm32wl = { version = "0.16.0", optional = true, default-features = false }
+stm32wb = { version = "0.16.0", optional = true, default-features = false }
 defmt = { version = "1.2", optional = true }

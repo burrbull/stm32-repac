@@ -14,36 +14,55 @@ jobs:
     strategy:
       matrix:
         include:
-          #- stm32c0
+          - crate: stm32c0
+            features: 'c011, c031, c071'
           #- stm32c5
           - crate: stm32f0
             features: 'f0x0, f0x1, f0x2, f0x8'
           - crate: stm32f1
-            features: 'f100, f101, f103, f105, f107'
+            features: 'f100, f101, f103, f107'
           - crate: stm32f2
             features: 'f215, f217'
           - crate: stm32f3
             features: 'f301, f302, f303, f334, f373'
           - crate: stm32f4
-            features: 'f401, f405, f407, f415, f417, f410, f411, f412, f413, f423, f427, f429, f437, f439, f446, f469, f479'
+            features: 'f401, f405, f407, f410, f411, f412, f413, f427, f429, f446, f469'
           - crate: stm32f7
             features: 'f722, f723, f730, f732, f733, f745, f746, f750, f756, f765, f767, f769, f777, f778, f779'
-          #- stm32g0
+          - crate: stm32g0
+            features: 'g030, g031, g041, g050, g051, g061, g070, g071, g081, g0b0, g0b1, g0c1'
           - crate: stm32g4
             features: 'g431, g441, g471, g473, g474, g483, g484, g491, g4a1'
-          #- stm32h5
+          - crate: stm32h5
+            features: 'h503, h523, h533, h562, h563, h573'
           - crate: stm32h7
-            features: 'h723, h725, h730, h733, h735, h742, h743, h743v, h745, h745cm7, h747, h747cm7, h750, h753, h753v, h755, h755cm7, h757, h757cm7, h7a3, h7b0, h7b3, h7r, h7s'
-          #- stm32l0
-          #- stm32l1
-          #- stm32l4
-          #- stm32l5
-          #- stm32mp1
-          #- stm32n6
-          #- stm32u0
-          #- stm32u5
-          #- stm32wl
-          #- stm32wb
+            features: 'h723, h725, h730, h733, h735, h742, h743, h743v, h750, h753, h753v'
+          - crate: stm32h7x
+            features: 'h745, h745cm7, h747, h747cm7, h750, h755, h755cm7, h757, h757cm7, h7a3, h7b0, h7b3'
+          - crate: stm32h7+
+            features: 'h7r, h7s'
+          - crate: stm32l0
+            features: 'l0x0, l0x1, l0x2, l0x3'
+          - crate: stm32l1
+            features: 'l100, l151, l152, l162'
+          - crate: stm32l4
+            features: 'l412, l4x1, l4x2, l4x3, l4x5, l4x6'
+          - crate: stm32l4+
+            features: 'l4p5, l4r5, l4r9'
+          - crate: stm32l5
+            features: 'l552, l562'
+          - crate: stm32mp1
+            features: 'mp153, mp157'
+          - crate: stm32n6
+            features: 'n645, n647, n655, n657'
+          - crate: stm32u0
+            features: 'u031, u073, u083'
+          - crate: stm32u5
+            features: 'u535, u545, u575, u585, u595, u599, u5a5, u5a9'
+          - crate: stm32wl
+            features: 'wl5x_cm0p, wl5x_cm4, wle5'
+          - crate: stm32wb
+            features: 'wb55'
           #- stm32wb0
           #- stm32wba
 
@@ -56,7 +75,7 @@ jobs:
         with:
           components: rustfmt
 
-      - name: Check PACs
+      - name: Check ${{ matrix.crate }} PACs
         uses: cliffano/command-loop-action@main
         with:
           items: ${{ matrix.features }}

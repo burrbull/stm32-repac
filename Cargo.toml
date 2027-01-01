@@ -1,0 +1,134 @@
+[package]
+name = "stm32-repac"
+keywords = ["arm", "cortex-m", "stm32", "pac"]
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/burrbull/stm32-repac"
+documentation = "https://docs.rs/stm32-repac"
+readme = "README.md"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+
+[features]
+defmt = ["dep:defmt"]
+
+f0x0 = ["f0", "stm32f0?/stm32f0x0"]
+f0x1 = ["f0", "stm32f0?/stm32f0x1"]
+f0x2 = ["f0", "stm32f0?/stm32f0x2"]
+f0x8 = ["f0", "stm32f0?/stm32f0x8"]
+
+f100 = ["f1", "stm32f1?/stm32f100"]
+f101 = ["f1", "stm32f1?/stm32f101"]
+f103 = ["f1", "stm32f1?/stm32f103", "uart4"]
+f105 = ["f1", "stm32f1?/stm32f107", "uart4"]
+f107 = ["f1", "stm32f1?/stm32f107", "uart4"]
+
+f215 = ["f2", "stm32f2?/stm32f215"]
+f217 = ["f2", "stm32f2?/stm32f217"]
+
+f301 = ["f3", "stm32f3?/stm32f301"]
+f302 = ["f3", "stm32f3?/stm32f302"]
+f303 = ["f3", "stm32f3?/stm32f303"]
+f334 = ["f3", "stm32f3?/stm32f3x4", "hrtim_v1"]
+f373 = ["f3", "stm32f3?/stm32f373"]
+
+f401 = ["f4", "stm32f4?/stm32f401"]
+f405 = ["f4", "stm32f4?/stm32f405", "uart4"]
+f407 = ["f4", "stm32f4?/stm32f407", "uart4"]
+f415 = ["f4", "stm32f4?/stm32f405", "uart4"]
+f417 = ["f4", "stm32f4?/stm32f407", "uart4"]
+f410 = ["f4", "stm32f4?/stm32f410"]
+f411 = ["f4", "stm32f4?/stm32f411"]
+f412 = ["f4", "stm32f4?/stm32f412"]
+f413 = ["f4", "stm32f4?/stm32f413", "uart4"]
+f423 = ["f4", "stm32f4?/stm32f413", "uart4"]
+f427 = ["f4", "stm32f4?/stm32f427", "uart4"]
+f429 = ["f4", "stm32f4?/stm32f429", "uart4"]
+f437 = ["f4", "stm32f4?/stm32f427", "uart4"]
+f439 = ["f4", "stm32f4?/stm32f429", "uart4"]
+f446 = ["f4", "stm32f4?/stm32f446", "uart4"]
+f469 = ["f4", "stm32f4?/stm32f469", "uart4"]
+f479 = ["f4", "stm32f4?/stm32f469", "uart4"]
+
+f722 = ["f7", "stm32f7?/stm32f722"]
+f723 = ["f7", "stm32f7?/stm32f723"]
+f730 = ["f7", "stm32f7?/stm32f730"]
+f732 = ["f7", "stm32f7?/stm32f732"]
+f733 = ["f7", "stm32f7?/stm32f733"]
+f745 = ["f7", "stm32f7?/stm32f745"]
+f746 = ["f7", "stm32f7?/stm32f746"]
+f750 = ["f7", "stm32f7?/stm32f750"]
+f756 = ["f7", "stm32f7?/stm32f756"]
+f765 = ["f7", "stm32f7?/stm32f765"]
+f767 = ["f7", "stm32f7?/stm32f767"]
+f769 = ["f7", "stm32f7?/stm32f769"]
+f777 = ["f7", "stm32f7?/stm32f777"]
+f778 = ["f7", "stm32f7?/stm32f778"]
+f779 = ["f7", "stm32f7?/stm32f779"]
+
+g431 = ["g4", "stm32g4?/stm32g431"]
+g441 = ["g4", "stm32g4?/stm32g441"]
+g471 = ["g4", "stm32g4?/stm32g471"]
+g473 = ["g4", "stm32g4?/stm32g473"]
+g474 = ["g4", "stm32g4?/stm32g474", "hrtim_v2"]
+g483 = ["g4", "stm32g4?/stm32g483"]
+g484 = ["g4", "stm32g4?/stm32g484", "hrtim_v2"]
+g491 = ["g4", "stm32g4?/stm32g491"]
+g4a1 = ["g4", "stm32g4?/stm32g4a1"]
+
+h723 = ["h7", "stm32h7?/stm32h723"]
+h725 = ["h7", "stm32h7?/stm32h725"]
+h730 = ["h7", "stm32h7?/stm32h730"]
+h733 = ["h7", "stm32h7?/stm32h733"]
+h735 = ["h7", "stm32h7?/stm32h735"]
+h742 = ["h7", "stm32h7?/stm32h742", "hrtim_v1_1"]
+h743 = ["h7", "stm32h7?/stm32h743", "hrtim_v1_1"]
+h743v = ["h7", "stm32h7?/stm32h743v", "hrtim_v1_1"]
+h745 = ["h7", "stm32h7?/stm32h745cm4", "hrtim_v1_1"]
+h745cm7 = ["h7", "stm32h7?/stm32h745cm7", "hrtim_v1_1"]
+h747 = ["h7", "stm32h7?/stm32h747cm4", "hrtim_v1_1"]
+h747cm7 = ["h7", "stm32h7?/stm32h747cm7", "hrtim_v1_1"]
+h750 = ["h7", "stm32h7?/stm32h750", "hrtim_v1_1"]
+h753 = ["h7", "stm32h7?/stm32h753", "hrtim_v1_1"]
+h753v = ["h7", "stm32h7?/stm32h753", "hrtim_v1_1"]
+h755 = ["h7", "stm32h7?/stm32h755cm4", "hrtim_v1_1"]
+h755cm7 = ["h7", "stm32h7?/stm32h755cm7", "hrtim_v1_1"]
+h757 = ["h7", "stm32h7?/stm32h757cm4", "hrtim_v1_1"]
+h757cm7 = ["h7", "stm32h7?/stm32h757cm7", "hrtim_v1_1"]
+h7a3 = ["h7", "stm32h7?/stm32h7a3"]
+h7b0 = ["h7", "stm32h7?/stm32h7b0"]
+h7b3 = ["h7", "stm32h7?/stm32h7b3"]
+h7r = ["h7", "stm32h7?/stm32h7r"]
+h7s = ["h7", "stm32h7?/stm32h7s"]
+
+# Internal features
+f0 = ["dep:stm32f0", "uart_v1", "gpio_v1"]
+f1 = ["dep:stm32f1", "uart_v1", "gpio_v1"]
+f2 = ["dep:stm32f2", "uart_v2", "gpio_v2"]
+f3 = ["dep:stm32f3", "uart_v3", "gpio_v2"]
+f4 = ["dep:stm32f4", "uart_v2", "gpio_v2"]
+f7 = ["dep:stm32f7", "uart_v3", "gpio_v2"]
+g4 = ["dep:stm32g4", "uart_v4", "gpio_v2"]
+h7 = ["dep:stm32h7", "uart_v4", "gpio_v2"]
+
+gpio_v1 = []
+gpio_v2 = []
+hrtim_v1 = []
+hrtim_v1_1 = []
+hrtim_v2 = []
+uart_v1 = []
+uart_v2 = []
+uart_v3 = []
+uart_v4 = []
+uart4 = []
+
+[dependencies]
+stm32f0 = { version = "0.16.0", optional = true, default-features = false }
+stm32f1 = { version = "0.16.0", optional = true, default-features = false }
+stm32f2 = { version = "0.16.0", optional = true, default-features = false }
+stm32f3 = { version = "0.16.0", optional = true, default-features = false }
+stm32f4 = { version = "0.16.0", optional = true, default-features = false }
+stm32f7 = { version = "0.16.0", optional = true, default-features = false }
+stm32g4 = { version = "0.16.0", optional = true, default-features = false }
+stm32h7 = { version = "0.16.0", optional = true, default-features = false }
+defmt = { version = "1.2", optional = true }
